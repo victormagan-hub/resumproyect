@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .cont{
+           
+         background:white;
+        border-radius: 15px;
+        border-width: 5px;
+        border-style: solid;
+        border-color: antiquewhite;
+       
+
+        }
+      
+     
+        img{
+            width: 100%;
+            border-radius: 5px;
+            height: 480px;
+        }
+        
+        .links{
+            background: #253B85;
+            gap: 30px;
+            padding: 5px;
+            display: flex;
+            align-items:center;
+
+           
+
+
+        }
+
+    
+        nav a {
+            color: white;
+            padding: 7px;
+            text-decoration: none;
+  
+        }
+
+
+        nav a:hover{
+            color: black;
+            background-color: white;
+            border-radius: 5px;
+        }
+       
+
+
+        label{
+            color: white;
+        }
+
+        .contenedor{
+            text-align: center;
+            padding: 5px;
+            background: #253B85;
+             border-style: solid;
+             border-color: white;
+             color: white;
+
+        }
+
+        .exper1{
+            border-style: solid;
+            border-color: white;
+            padding: 10px;
+        }
+
+
+        .crea{
+            text-align: center;
+            background: #253B85;
+            color: white;
+            padding: 20px;
+        }
+
+        .forml{
+            border-style: solid;
+            border-color: white;
+            gap: 5px;
+            padding: 10px;
+
+        }
+
+        label{
+            padding: 8px;
+
+        }
+
+        label:hover{
+            background-color: white;
+            color:black;
+            border-radius: 5px;
+
+        }
+
+        select{
+            padding: 8px;
+        }
+
+        select:hover{
+            background-color: black;
+            color: white;
+        }
+
+        input{
+            padding: 8px;
+        }
+
+        input:hover{
+            background-color: black;
+            color: white;
+        }
+
+        .fechedad{
+            color: white;
+            background: #253B85;
+            
+            gap: 20px;
+        
+
+        }
+
+        .centro{
+            text-align: center;
+        }
+
+
+         
+         @media (max-width: 600px){
+            .cont{
+            flex-direction: column;
+
+        }
+        }
+
+    </style>
+</head>
+<body>
+    <div class="cont">
+        <div >
+
+            <img src="../imagen/cursosia.jpg" alt="">
+         </div >
+         
+            <nav class="links">
+            <a  href="html1.html">Que es la IA?  </a>
+            
+            <a  href="html2.html"> Principales Aplicaciones de la IA </a>
+            
+            <a  href="html3.html">  Noticias</a>
+            
+            <a  href="html4.html">Cursos </a>
+            
+            <a href="">Contacto </a>
+             
+            
+         <div >
+            <label for="idiomas">Idiomas</label>
+            <select name="idiomas" id="idiomas">
+            <option value="Español">Español</option>
+            <option value="Ingles">Ingles</option>
+            <option value="Portugues">Portugues</option>
+            </select>
+        </div>
+            
+          </nav>
+
+          <div class="contenedor">
+            <div class="exper1">
+                <h3>REGISTRA AHORA</h3>
+
+                <p>Aprende los conseptos basicos y sus aplicaciones</p>
+            
+            </div>
+           
+
+              
+               
+            <div class="exper1">
+                <h1>Formulario De Datos personales</h1>
+            </div>
+           
+
+
+           
+            <div class="exper1">
+                <h3>MACHINE LEARNINGL</h3>
+
+                <p>Desarrolla modelos y analisis de datos</p>
+            </div>
+
+
+            <div class="forml">
+                <form>
+                    <input type="email" placeholder="Ingresar Email"> <br>
+
+                    
+                    <input type="text" placeholder="Ingresar NombreS"> <br>
+                   
+                    <input type="text" placeholder="Ingresar Primer Apellido"  > <br>
+                   
+                    <input type="text" placeholder="Ingresar Segundo Apellido" > <br> <br> <br>
+            
+                    <label for="">Estudios</label> <br>
+                    <input type="radio" name="educacion" > <label for="">Educacion primaria</label>
+                    
+                    <input type="radio" name="educacion"> <label for="">Educacion secundaria</label>
+
+                    <input type="radio" name="educacion"> <label for="">Vachillerato</label>
+
+                    <input type="radio" name="educacion"> <label for="">Estudios universitarios</label>
+                </form>
+                
+           
+           </div>
+       </div>
+
+       <div class="fechedad">
+        <div class="centro">
+            <form>
+               <label for="">Tu edad</label> <br>
+                    <input type="radio" name="edades"> <label for="">Menor de edad</label>
+                     <br> 
+                    <input type="date" name="edades"> <label for="">Fecha</label> <br> <br>
+                    <input type="radio" name="edades"> <label for="">Mayor de edad</label>
+                    
+                    
+                        <input  type="submit" value="Enviar">
+                        <input type="reset" value="Limpiar">
+ 
+                   
+                    </form>
+        </div>
+           
+                
+                   
+       </div>
+
+
+
+           
+                    <div class="crea">
+                        <p>INTELIGENCIA ARTIFICIAL
+                    victor Augusto Magan España portada_5</p>
+                    </div>
+    </div>
+
+</body>
+</html>
